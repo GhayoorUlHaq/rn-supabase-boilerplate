@@ -1,6 +1,14 @@
-# Welcome to your Expo app 👋
+# Expo App with Supabase Authentication 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is an [Expo](https://expo.dev) project with integrated Supabase authentication, user profiles, and avatar upload functionality.
+
+## Features
+
+- 🔐 **Authentication**: Email/password sign-up and sign-in
+- 👤 **User Profiles**: Manage username, website, and profile information
+- 📸 **Avatar Upload**: Upload and manage profile pictures
+- 🎨 **Themed UI**: Dark/light mode support with custom themed components
+- 📱 **Tab Navigation**: Clean tab-based navigation structure
 
 ## Get started
 
@@ -10,7 +18,24 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npm install
    ```
 
-2. Start the app
+2. Configure Supabase
+
+   ```bash
+   # Copy the example environment file
+   cp .env.example .env
+   ```
+   
+   Edit `.env` and replace with your actual Supabase credentials:
+   ```
+   EXPO_PUBLIC_SUPABASE_URL=https://your-project-ref.supabase.co
+   EXPO_PUBLIC_SUPABASE_ANON_KEY=your-anon-key-here
+   ```
+
+3. Set up Supabase Database
+
+   Apply the database migrations in the `supabase/migrations/` directory to your Supabase project.
+
+4. Start the app
 
    ```bash
    npx expo start
