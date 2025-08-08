@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Alert, StyleSheet } from 'react-native';
-import { supabase } from '../lib/supabase';
+import { supabase } from '@/lib/supabase';
 import { ThemedView } from './ThemedView';
 import { ThemedText } from './ThemedText';
 import { ThemedTextInput } from './ThemedTextInput';

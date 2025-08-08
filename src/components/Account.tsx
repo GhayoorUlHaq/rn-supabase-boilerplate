@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { supabase } from '../lib/supabase';
+import { supabase } from '@/lib/supabase';
 import { StyleSheet, Alert, ScrollView } from 'react-native';
 import { Session } from '@supabase/supabase-js';
 import { ThemedView } from './ThemedView';

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { supabase } from '../lib/supabase';
+import { supabase } from '@/lib/supabase';
 import { StyleSheet, Alert, TouchableOpacity } from 'react-native';
 import { Image } from 'expo-image';
 import DocumentPicker, { isCancel, isInProgress, types } from 'react-native-document-picker';
